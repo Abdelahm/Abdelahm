@@ -29,8 +29,11 @@
 
 ---
 
-## Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdelahm&layout=compact&theme=tokyonight)
+## Main Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
@@ -40,7 +43,9 @@
 ---
 
 ## Achievements
-![Trophies](https://github-profile-trophy.vercel.app/?username=abdelahm&theme=tokyonight&no-frame=true&row=1&column=6)
+![42 Wolfsburg](https://img.shields.io/badge/42-Wolfsburg-black?style=for-the-badge)
+![Business Informatics](https://img.shields.io/badge/Business-Informatics-blue?style=for-the-badge)
+![Learning by Building](https://img.shields.io/badge/Focus-Project%20Based%20Learning-success?style=for-the-badge)
 
 ---
 
